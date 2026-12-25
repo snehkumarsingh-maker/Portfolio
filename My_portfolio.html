@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sneh Kumar Singh</title>
+<meta name="claude:search" content="Personal portfolio of Sneh Kumar Singh, a first-year B.Tech CSE student at LPU. Dark design with flowing gold lines with projects, skills, experience and contact links, plus a small shuttle that travels as you scroll.">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#F4F1EA;--ink:#181818;--blue:#1B3F8B;--rule:#18181833;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--paper);color:var(--ink);font:1.05rem/1.65 'IBM Plex Sans',sans-serif}
+a{color:var(--blue);text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0);background:var(--paper);border-bottom:1px solid var(--ink);z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--paper);z-index:6}
+nav{display:flex;flex-wrap:wrap;gap:.2rem 1.5rem;max-width:68rem;margin:auto;padding:.8rem 1.25rem}
+nav a{color:var(--ink);text-decoration:none;background:linear-gradient(var(--blue),var(--blue)) left bottom/0 2px no-repeat;transition:background-size .3s}
+nav a:hover,nav a.on{background-size:100% 2px}
+.route{position:relative;height:3px;background:var(--rule)}
+#bus{position:absolute;top:-6px;left:0;width:30px;height:15px;background:var(--blue);border-radius:4px 7px 2px 2px}
+#bus::after{content:"";position:absolute;inset:3px 4px 7px;background:repeating-linear-gradient(90deg,var(--paper) 0 5px,transparent 5px 8px)}
+main,footer{max-width:68rem;margin:auto;padding:0 1.25rem}
+h1{font:700 clamp(3.2rem,12vw,8.5rem)/.95 'Newsreader',serif;padding:4rem 0 1.5rem;letter-spacing:-.02em}
+h1 span{display:inline-block;animation:set .7s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(var(--i)*55ms)}
+h1 div{white-space:nowrap}
+@keyframes set{from{opacity:0;transform:translateY(-.3em) rotate(-8deg)}}
+.intro{display:grid;grid-template-columns:2fr 1fr;gap:2rem;border-top:3px double var(--ink);padding:1.5rem 0 4rem}
+.intro p:first-child{font:500 1.45rem/1.5 'Newsreader',serif;max-width:36rem}
+.mono{font:0.85rem/1.7 'IBM Plex Mono',monospace}
+section{display:grid;grid-template-columns:1fr 3fr;gap:2rem;border-top:1px solid var(--ink);padding:2.5rem 0 4rem}
+h2{font:700 2rem/1.1 'Newsreader',serif}
+details{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;font:500 clamp(1.5rem,4vw,2.3rem)/1.2 'Newsreader',serif;transition:padding .25s,color .25s}
+summary:hover{padding-left:.6rem;color:var(--blue)}
+summary::after{content:"+";transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details>div{padding:0 0 1.5rem;max-width:38rem;animation:open .35s ease}
+@keyframes open{from{opacity:0;transform:translateY(-8px)}}
+dl{display:grid;grid-template-columns:10rem 1fr;gap:1.2rem}
+dt{font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips span,button,.btn{border:1px solid var(--ink);padding:.3rem .8rem;background:var(--paper);color:var(--ink);box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s;font:inherit;text-decoration:none}
+.chips span:hover,button:hover,.btn:hover{transform:translate(1px,1px);box-shadow:2px 2px 0 var(--ink)}
+button:active,.btn:active{transform:translate(3px,3px);box-shadow:none}
+button{cursor:pointer}
+ul{list-style:none}
+li{padding:.7rem 0;border-bottom:1px solid var(--rule)}
+.email{font:700 clamp(1.3rem,5vw,2.6rem)/1.3 'Newsreader',serif;overflow-wrap:anywhere;margin-bottom:1rem;user-select:all}
+.row{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem}
+footer{border-top:3px double var(--ink);padding-top:1rem;padding-bottom:2rem}
+@media(max-width:700px){.intro,section{grid-template-columns:1fr;gap:1rem}dl{grid-template-columns:1fr;gap:.4rem}dd{margin-bottom:1rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style>
+:root{color-scheme:dark;--paper:#0d0f14;--ink:#eceae6;--blue:#d9a866;--rule:#eceae61f}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+header,body::before{background:#0d0f14ee}
+header{border-bottom:1px solid var(--rule)}
+h1{min-height:70vh;display:flex;flex-direction:column;justify-content:center;font-size:clamp(3rem,10vw,7.5rem);font-weight:500}
+.intro,section{background:#12151ce6;border:1px solid var(--rule);padding:2rem;margin-bottom:5rem}
+.js .rv{opacity:0;transform:translateY(20px)}
+.rv{transition:opacity .8s,transform .8s}
+.js .rv.in{opacity:1;transform:none}
+.chips span,button,.btn{border-color:#eceae64d;box-shadow:none;background:transparent}
+.chips span:hover,button:hover,.btn:hover{border-color:var(--blue);box-shadow:none;transform:translateY(-2px)}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header>
+<nav><a href="#about">About</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="route" aria-hidden="true"><div id="bus"></div></div>
+</header>
+<main>
+<h1 aria-label="Sneh Kumar Singh"></h1>
+<div class="intro" id="about">
+<p>I’m Sneh, a B.Tech CSE student at LPU. I enjoy building practical, real-world things more than memorising theory, especially web apps and tools that cleanly solve everyday campus problems.</p>
+<p class="mono">B.Tech CSE (Core), 1st year<br>Lovely Professional University, Punjab<br>Open to internships, hackathons, freelance work, open source and networking</p>
+</div>
+
+<section id="work"><h2>Projects</h2><div>
+<details open><summary>LPU NoticeHub</summary><div>
+<p>A campus notice aggregator that brings notices into one clean place. It is a responsive, role-based web app.</p>
+<p class="mono">HTML, CSS, vanilla JavaScript</p>
+<p><a href="https://github.com/snehkumarsingh-maker" target="_blank" rel="noopener">See my GitHub</a></p></div></details>
+<details><summary>Smart LED Transit Board</summary><div>
+<p>“Waiting for the Shuttle”, an INT335 Design Thinking project for the LPU Block 32/38 shuttle stop. As Prototype Lead, I designed and user-tested the v1 and v2 prototypes.</p>
+<p class="mono">Design thinking, prototyping, user testing</p></div></details>
+</div></section>
+
+<section id="skills"><h2>Skills</h2><dl>
+<dt>Languages</dt><dd class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>C</span></dd>
+<dt>Tools</dt><dd class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Notion</span><span>Framer</span><span>AutoCAD</span></dd>
+<dt>Ways of working</dt><dd class="chips"><span>Design thinking</span><span>Prototyping</span><span>Problem solving</span></dd>
+</dl></section>
+
+<section id="experience"><h2>Experience</h2><ul>
+<li><b>DEVSTORM 2026 Hackathon, LPU.</b> Took part in the 36-hour hackathon with Team SD353.</li>
+<li><b>MLH Global Hack Week, July 2026.</b> Completed GitHub Codespaces and repository management challenges.</li>
+<li><b>Anthropic, December 2026.</b> AI Fluency: Framework &amp; Foundations certificate.</li>
+<li><b>Infosys Springboard.</b> C programming course.</li>
+<li><b>Workshops and outreach.</b> ISRO IIRS outreach modules and AWS campus technical sessions (re:Invent Fest).</li>
+</ul></section>
+
+<section id="contact"><h2>Contact</h2><div>
+
+<div class="row"><button id="copy">Copy email</button><a class="btn" href="mailto:snehkumarsingh78@gmail.com">Write an email</a></div>
+<div class="row"><a href="https://github.com/snehkumarsingh-maker" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/sneh-kumar-singh-153024419/" target="_blank" rel="noopener">LinkedIn</a></div>
+<p class="mono">LeetCode and HackerRank profiles coming soon.</p>
+</div></section>
+</main>
+<footer class="mono">Sneh Kumar Singh, 2026</footer>
+<script>
+const h=document.querySelector('h1');let i=0;
+['Sneh Kumar','Singh'].forEach(line=>{const d=document.createElement('div');d.setAttribute('aria-hidden','true');
+[...line].forEach(c=>{const s=document.createElement('span');s.textContent=c===' '?'\u00a0':c;s.style.setProperty('--i',i++);d.append(s)});h.append(d)});
+const bus=document.getElementById('bus'),links=[...document.querySelectorAll('nav a')];
+function move(){const max=document.documentElement.scrollHeight-innerHeight,p=max>0?Math.min(1,scrollY/max):0;
+bus.style.left=`calc(${p*100}% - ${p*30}px)`;
+let cur=null;links.forEach(a=>{if(document.querySelector(a.hash).getBoundingClientRect().top<innerHeight*.4)cur=a});
+if(p>.98)cur=links[links.length-1];
+links.forEach(a=>a.classList.toggle('on',a===cur))}
+addEventListener('scroll',move,{passive:true});addEventListener('resize',move);move();
+const b=document.getElementById('copy');
+b.onclick=async()=>{try{await navigator.clipboard.writeText('snehkumarsingh78@gmail.com');b.textContent='Email copied'}
+catch(e){b.textContent='Copy failed, use Write an email'}
+setTimeout(()=>b.textContent='Copy email',2500)};
+</script>
+<script>
+(()=>{const c=document.getElementById('sky'),g=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W,H,mx=.5,tx=.5;
+function size(){const r=Math.min(devicePixelRatio,2);W=innerWidth;H=innerHeight;c.width=W*r;c.height=H*r;g.setTransform(r,0,0,r,0,0);if(still)draw(0)}
+function draw(ms){const t=ms/1000;mx+=(tx-mx)*.04;g.fillStyle='#0d0f14';g.fillRect(0,0,W,H);
+const l=g.createRadialGradient(W*mx,H*.2,0,W*mx,H*.2,Math.max(W,H)*.7);l.addColorStop(0,'#d9a8661f');l.addColorStop(1,'#d9a86600');g.fillStyle=l;g.fillRect(0,0,W,H);
+for(let i=0;i<34;i++){g.strokeStyle=`rgba(217,168,102,${.05+.2*Math.sin(i/34*Math.PI)})`;g.beginPath();
+for(let x=0;x<=W+12;x+=12){const u=x/W,y=H*.45+i*H*.016+Math.sin(u*5+t*.35+i*.12)*H*.07*Math.sin(u*2+t*.2)+Math.sin(u*11-t*.5+i*.2)*9-Math.exp(-((u-mx)**2)*40)*40;x?g.lineTo(x,y):g.moveTo(x,y)}g.stroke()}}
+addEventListener('resize',size);addEventListener('pointermove',e=>tx=e.clientX/W);size();
+if(!still)(function loop(ms=0){draw(ms);requestAnimationFrame(loop)})();
+if(!still&&'IntersectionObserver'in window){const io=new IntersectionObserver(a=>a.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.08});
+document.documentElement.classList.add('js');document.querySelectorAll('.intro,section').forEach(el=>{el.classList.add('rv');io.observe(el)})}
+})();
+</script>
+</body>
+</html>
